@@ -10,9 +10,12 @@ Everybody have different interests and knowledges and thanks to this platform, t
 
 There is no aim of earning money yet.
 
-## Use-Case of System
+## User Requirements
 
-Which features and how many roles there are in the system are described in this chapter.
+Which features and how many roles there are in the system are described in use-case table.
+
+**Use-Case Table:**
+***
 
 | Req.No | By Whom | Feature | Feature Description | 
 |-------------|-------------|------------|------------| 
