@@ -37,9 +37,10 @@ Which features and how many roles there are in the system are described in use-c
 3. After that, system should send an e-mail to user because of validation.
 4. User should open e-mail and validate account to complete registration successfully.
 
-| Req.No | Role |  User Requirements | 
-|-------------|-------------|------------| 
-| 1.1.1 | Builder/ Normal User |   | 
-| 1.1.2 | Builder/ Normal User |   | 
-| 1.1.3 | Builder/ Normal User |   | 
-| 1.1.4 | Builder/ Normal User |   | 
+### 4.2. Login 
+
+1. Users should login with their username and password. 
+2. System should check typing username and password with database. 
+3. If result is okey, users are allowed to access system. If result is nok, error message is provided.
+4. In case of forgetting username or password, users shall be able to use "I don't remember my username or password" link and providing enter their e-mail address.
+5. System send an e-mail which contains their username and a link to reset their informations. By clicking this link, users shall be able to reset their password.
