@@ -13,14 +13,6 @@ There is no aim of earning money yet.
 There is three different user in the system;
 
 
-/***
-| Req. No | Who | Feature | Feature Description | 
-|-------------|------------|------------|------------|
-| Cat         | Soccer     | Apple      | Apple      |
-| Dog         | Basketball | Orange     | Orange     |
-***/
-
-
 **1. Community Builder**
 
 * This type of users can create new community. 
