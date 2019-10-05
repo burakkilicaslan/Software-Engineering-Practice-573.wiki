@@ -32,9 +32,14 @@ Which features and how many roles there are in the system are described in use-c
 
 ### 4.1. Register 
 
+1. When anybody want to register system, he/she should enter name, surname, e-mail, username and password.
+2. System should check username whether another user has or not.
+3. After that, system should send an e-mail to user because of validation.
+4. User should open e-mail and validate account to complete registration successfully.
+
 | Req.No | Role |  User Requirements | 
 |-------------|-------------|------------| 
-| 1.1.1 | Builder/ Normal User |  When anybody want to register system, he/she should enter name, surname, e-mail, username and password. | 
-| 1.1.2 | Builder/ Normal User |  System should check username whether another user has or not. | 
-| 1.1.3 | Builder/ Normal User |  After that, system should send an e-mail to user because of validation. | 
-| 1.1.4 | Builder/ Normal User |   User should open e-mail and validate account to complete registration successfully. | 
+| 1.1.1 | Builder/ Normal User |   | 
+| 1.1.2 | Builder/ Normal User |   | 
+| 1.1.3 | Builder/ Normal User |   | 
+| 1.1.4 | Builder/ Normal User |   | 
