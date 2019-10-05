@@ -20,13 +20,12 @@ Which features and how many roles there are in the system are described in use-c
 | Req.No | Role | Feature | Feature Description | 
 |-------------|-------------|------------|------------| 
 | 1.1 | Builder/ Normal User | Register | Anybody shall be able to register website with validate e-mail and password. | 
-| 1.2 | Builder/ Normal User |Login | Users should login with their username and password. System should check typing username and password with database. If result is okey, users are allowed to access system. If result is nok, error message is provided. |
-| 1.3 |Builder/ Normal User | Forget username/password | System should allow to reset username and password. Users who forget their informations can click "I don't remember my username or password" link. They enter their e-mail address and system send an e-mail to reset their informations. |
-| 1.4 | Builder/ Normal User/ Public | Homepage | System homepage contains search area, contents menu and flow area which contains users shares and posts. Flows should be specialized to users according to interests, following communities etc. |
-| 1.5 | Builder/ Normal User/ Public |Search Page | Users shall be able to search posts, communities, contents and other users. When they enter what they want to search, results should be listed according to these four categories. |
+| 1.2 | Builder/ Normal User |Login | Users should login with their username and password. |
+| 1.3 | Builder/ Normal User/ Public | Homepage | System homepage contains search area, contents menu and flow area which contains users shares and posts. Flows should be specialized to users according to interests, following communities etc. |
+| 1.4 | Builder/ Normal User/ Public |Search Page | Users shall be able to search posts, communities, contents and other users. When they enter what they want to search, results should be listed according to these four categories. |
 | 1.5 | Builder/ Normal User |User Dashboard | User dashboard page consist of five category. User Profile, Following Communities, Following Users, My Posts and My Events. Users shall be able to change their informations in User Profile page, They shall be able to view and edit their following communities, users, posts and events. Events page should be viewed and opened just by builders role.|
-| 1.5 | Builder | Create New Community | Users who have community builder role shall be able to crate new community. |
-| 1.6 | Builder | Create New Content | Builders shall be able to create new forms to the communities. They shall be able to define labels and areas in the forms and edit. Basically, image, audio, video, text, e-mail, tel, URI, Date areas should be provided. |
+| 1.6 | Builder | Create New Community | Users who have community builder role shall be able to crate new community. |
+| 1.7 | Builder | Create New Content | Builders shall be able to create new forms to the communities. They shall be able to define labels and areas in the forms and edit. Basically, image, audio, video, text, e-mail, tel, URI, Date areas should be provided. |
 
 ## 4. Functional Requirements
 
@@ -40,6 +39,18 @@ Which features and how many roles there are in the system are described in use-c
 ### 4.2. Login 
 
 1. Users should login with their username and password. 
+2. System should check typing username and password with database. 
+3. If result is okey, users are allowed to access system. If result is nok, error message is provided.
+4. In case of forgetting username or password, users shall be able to use "I don't remember my username or password" link and providing enter their e-mail address.
+5. System send an e-mail which contains their username and a link to reset their informations. By clicking this link, users shall be able to reset their password.
+
+### 4.3. Homepage 
+
+1. Homepage contains search area, contents menu and flow area which contains users shares and posts.
+2. Search area should be placed above the page with a search bar. Users shall be able to search just typing and results should be listed 
+
+Users shall be able to search posts, communities, contents and other users. When they enter what they want to search, results should be listed according to these four categories. |
+ Flows should be specialized to users according to interests, following communities etc.
 2. System should check typing username and password with database. 
 3. If result is okey, users are allowed to access system. If result is nok, error message is provided.
 4. In case of forgetting username or password, users shall be able to use "I don't remember my username or password" link and providing enter their e-mail address.
