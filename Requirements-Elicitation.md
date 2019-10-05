@@ -14,7 +14,9 @@ There is three different user in the system;
 
 **1. Community Builder**
 
-this type of users can create new community. Community rules are defined by related community builders. Community builders have authority of remove every users in community and also have authority of make a user to new community builder.  
+* This type of users can create new community. 
+* Community rules are defined by related community builders. 
+* Community builders have authority of remove every users in community and also have authority of make a user to new community builder.  
 
 **2. Normal Users**
 
