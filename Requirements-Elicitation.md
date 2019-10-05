@@ -1,10 +1,12 @@
-# About 'Project Name' 
+# About "BSharing"
 
-This project is about community sharing platform. It provides to a platform which people can share their experiences, hobbies, knowledges or moments. 
+Bsharing is a website and provides a platform which people can share their experiences, hobbies, knowledges or moments.
 
 ## Business Requirements 
 
 Target of this project is gathering people in one platform and enable to them easy communication. 
+
+Everybody have different interests and knowledges and thanks to this platform, they will be able to share these experiences. Besides people who have same interests can be chance of communicate each other. 
 
 There is no aim of earning money yet.
 
@@ -22,16 +24,25 @@ There is three different role in the system;
 | 1.4 | Homepage | System homepage contains search area, contents menu and flow area which contains users shares and posts. Flows should be specialized to users according to interests, following communities etc. |
 | 1.5 | Search Page | Users shall be able to search posts, communities or other users. When they enter what they want to search, results should be listed according to these three category.  |
 | 1.5 | User Dashboard | User dashboard page consist of five category. User Profile, Following Communities, Following Users, My Posts and My Events. Users shall be able to change their informations in User Profile page, They shall be able to view and edit their following communities, users, posts and events. Events page should be viewed and opened just by community builders role.|
-| 1.5 | Create New Community | Users who have community builder role shall be able to crate new community. They enter  |
+| 1.5 | Create New Community | Users who have community builder role shall be able to crate new community. They should enter community name, description,  |
+| 1.6 | Post |  |
 
 
-**1. Community Builder**
-
-* This type of users can create new community. 
-* Community rules are defined by related community builders. 
-* Community builders have authority of remove every users in community and also have authority of make a user to new community builder.  
 
 **2. Normal Users**
 
-Normal users can follow these communities and share their 
+
+
+| Req.No | Feature | Feature Description | 
+|-------------|------------|------------| 
+| 1.1 | |  | 
+
+
+**3. Public**
+
+
+
+| Req.No | Feature | Feature Description | 
+|-------------|------------|------------| 
+| 1.1 | |  | 
 
