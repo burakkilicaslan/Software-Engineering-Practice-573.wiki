@@ -12,7 +12,7 @@ There is no aim of earning money yet.
 
 ## Use-Case of System
 
-
+Which features and how many roles there are in the system are described in this chapter.
 
 | Req.No | By Whom | Feature | Feature Description | 
 |-------------|-------------|------------|------------| 
@@ -26,21 +26,4 @@ There is no aim of earning money yet.
 | 1.6 | Builder, Normal User |Post |  |
 
 
-
-**2. Normal Users**
-
-
-
-| Req.No | Feature | Feature Description | 
-|-------------|------------|------------| 
-| 1.1 | |  | 
-
-
-**3. Public**
-
-
-
-| Req.No | Feature | Feature Description | 
-|-------------|------------|------------| 
-| 1.1 | |  | 
 
