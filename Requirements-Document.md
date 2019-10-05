@@ -19,7 +19,7 @@ Which features and how many roles there are in the system are described in use-c
 
 | Req.No | Role | Feature | Feature Description | 
 |-------------|-------------|------------|------------| 
-| 1.1 | Builder/ Normal User | Register | When anybody want to register system, he/she should enter name, surname, e-mail, username and password. System should check username whether another user has or not. After that, system should send an e-mail to user because of validation. User should open e-mail and validate account to complete registration successfully. | 
+| 1.1 | Builder/ Normal User | Register | Anybody shall be able to register website with validate e-mail and password. | 
 | 1.2 | Builder/ Normal User |Login | Users should login with their username and password. System should check typing username and password with database. If result is okey, users are allowed to access system. If result is nok, error message is provided. |
 | 1.3 |Builder/ Normal User | Forget username/password | System should allow to reset username and password. Users who forget their informations can click "I don't remember my username or password" link. They enter their e-mail address and system send an e-mail to reset their informations. |
 | 1.4 | Builder/ Normal User/ Public | Homepage | System homepage contains search area, contents menu and flow area which contains users shares and posts. Flows should be specialized to users according to interests, following communities etc. |
@@ -34,4 +34,7 @@ Which features and how many roles there are in the system are described in use-c
 
 | Req.No | Role |  User Requirements | 
 |-------------|-------------|------------| 
-| 1.1.1 | Builder/ Normal User |  When anybody want to register system, he/she should enter name, surname, e-mail, username and password. System should check username whether another user has or not. After that, system should send an e-mail to user because of validation. User should open e-mail and validate account to complete registration successfully. | 
+| 1.1.1 | Builder/ Normal User |  When anybody want to register system, he/she should enter name, surname, e-mail, username and password. | 
+| 1.1.2 | Builder/ Normal User |  System should check username whether another user has or not. | 
+| 1.1.3 | Builder/ Normal User |  After that, system should send an e-mail to user because of validation. | 
+| 1.1.4 | Builder/ Normal User |   User should open e-mail and validate account to complete registration successfully. | 
