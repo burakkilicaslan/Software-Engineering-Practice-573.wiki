@@ -4,11 +4,7 @@ Bsharing is a website and provides a platform which people can share their exper
 
 ## 2. Business Requirements 
 
-Target of this project is gathering people in one platform and enable to them easy communication. 
-
-Everybody have different interests and knowledges and thanks to this platform, they will be able to share these experiences. Besides people who have same interests can be chance of communicate each other. 
-
-There is no aim of earning money yet.
+Target of this project is that gathering people who have different interests and knowledges and thanks to this platform, they will be able to share these experiences and knowledges. Besides people who have same interests can be chance of communicate each other.
 
 ## 3. User Requirements
 
@@ -48,9 +44,11 @@ Which features and how many roles there are in the system are described in use-c
 
 1. System should allow builders to create new communities with rules and specifications which are defined by builders. 
 2. Community specifications shall be image, audio, video, text, e-mail, tel, URI, date, location areas/labels and builders shall be able to add these specifications for communities as required. 
-3. Builders shall be able to edit existing communities and specifications on this communities.  
-4. Users who have not builders role shall be able to post according to these specifications.  
-5. Builders shall be able to delete their own communities and normal user's posts. 
+3. These communities shall be able to be connected with wikidata informations according to 
+4. Builders shall be able to edit existing communities and specifications on this communities.
+5. Users who have not builders role shall be able to post according to these specifications. 
+6. Users shall be able to like and comment other posts. 
+7. Builders shall be able to delete their own communities and normal user's posts. 
 
 
 ### 4.4. Homepage 
