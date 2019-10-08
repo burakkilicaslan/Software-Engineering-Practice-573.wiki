@@ -23,7 +23,7 @@ Which features and how many roles there are in the system are described in use-c
 | 1.2 | Builder/ Normal User |Login | Users should login with their username and password. |
 | 1.3 | Builder |Content Management | Users who have builders role shall be able to create communities in order to share knowledges, hobbies, moments, to communicate with other users, to organize events etc..|
 | 1.4 | Builder/ Normal User/ Public | Homepage | Following communities, posts and users should be placed on homepage. For public users, top topic communities and posts should be placed.  |
-| 1.5 | Builder/ Normal User |Sharing| Users shall be able to share moments, hobbies etc. with posts in communities. |
+| 1.5 | Builder/ Normal User |Share and Follow| Users shall be able to share moments, hobbies etc. with posts in communities. Besides users shall be able to follow any communities without limited.|
 | 1.6 | Builder/ Normal User |User Dashboard | Users shall be able to manage their informations, posts or activities in the system.|
 
 
@@ -62,7 +62,7 @@ Which features and how many roles there are in the system are described in use-c
 5. Flow area should consist of recent posts of following communities or top posts which are defined considering comment numbers and most views. 
 
 
-### 4.5. Sharing 
+### 4.5. Share and Follow 
 
 1. Users shall be able to post in following communities according to community specifications.  
 3. Builders shall be able to delete posts which are shared in their community. 
