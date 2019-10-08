@@ -43,12 +43,13 @@ Which features and how many roles there are in the system are described in use-c
 ### 4.3. Content Management
 
 1. System should allow builders to create new communities with rules and specifications which are defined by builders. 
-2. Community specifications shall be image, audio, video, text, e-mail, tel, URI, date, location areas/labels and builders shall be able to add these specifications for communities as required. 
-3. These communities shall be able to be connected with wikidata informations according to 
-4. Builders shall be able to edit existing communities and specifications on this communities.
-5. Users who have not builders role shall be able to post according to these specifications. 
-6. Users shall be able to like and comment other posts. 
-7. Builders shall be able to delete their own communities and normal user's posts. 
+2. Community specifications type should be image, audio, video, text, e-mail, tel, URI, date, location areas/labels and 
+3. Builders shall be able to add lots of specifications using these data types. 
+4. Every community should be consist a label which is tag of content and connected with wikidata and also description which describes what about community is. 
+5. Builders shall be able to edit existing communities and specifications on this communities.
+6. Users who have not builders role shall be able to post according to these specifications. 
+7. Users shall be able to like and comment other posts. 
+8. Builders shall be able to delete their own communities and normal user's posts. 
 
 
 ### 4.4. Homepage 
