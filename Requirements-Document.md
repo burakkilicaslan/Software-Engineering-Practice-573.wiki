@@ -21,7 +21,7 @@ Which features and how many roles there are in the system are described in use-c
 |-------------|-------------|------------|------------| 
 | 1.1 | Builder/ Normal User | Register | Anybody shall be able to register website with validate e-mail and password. | 
 | 1.2 | Builder/ Normal User |Login | Users should login with their username and password. |
-| 1.3 | Builder |Content Management | Users who have builders shall be able to create communities in order to share knowledges, hobbies, moments, to communicate with other users, to organize events etc..|
+| 1.3 | Builder |Content Management | Users who have builders role shall be able to create communities in order to share knowledges, hobbies, moments, to communicate with other users, to organize events etc..|
 | 1.4 | Builder/ Normal User/ Public | Homepage | Following communities, posts and users should be placed on homepage. For public users, top topic communities and posts should be placed.  |
 | 1.5 | Builder/ Normal User |Sharing| Users shall be able to share moments, hobbies etc. with posts in communities. |
 | 1.6 | Builder/ Normal User |User Dashboard | Users shall be able to manage their informations, posts or activities in the system.|
