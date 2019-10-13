@@ -74,3 +74,4 @@ Which features and how many roles there are in the system are described in use-c
 1. User dashboard page should consist of four category. User Profile, Following Communities, Following Users, My Posts. 
 3. Users shall be able to change their informations such as username, e-mail and passwords in User Profile page. Besides they shall be able to add personal informations such as university, hobbies, job etc.
 4. Users shall be able to view and edit own following communities, following users and posts.
+
