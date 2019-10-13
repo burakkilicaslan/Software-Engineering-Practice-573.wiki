@@ -18,7 +18,7 @@ Which features and how many roles there are in the system are described in use-c
 | 1.1 | Builder/ Normal User | Register | Anybody shall be able to register website with validate e-mail and password. | 
 | 1.2 | Builder/ Normal User |Login | Users should login with their username and password. |
 | 1.3 | Builder |Content Management | Users who have builders role shall be able to create communities in order to share knowledges, hobbies, moments, to communicate with other users, to organize events etc..|
-| 1.4 | Builder/ Normal User |Share and Follow| Users shall be able to share moments, hobbies etc. with posts in communities. Besides users shall be able to follow any communities without limited.|
+| 1.4 | Builder/ Normal User |Join Communities and Post| Users shall be able to share moments, hobbies etc. with posts in communities. Besides users shall be able to follow any communities without limited.|
 | 1.5 | Builder/ Normal User/ Public | Homepage | Following communities, posts and users should be placed on homepage. For public users, top topic communities and posts should be placed.  |
 | 1.6 | Builder/ Normal User |User Dashboard | Users shall be able to manage their informations, posts or activities in the system.|
 
@@ -42,23 +42,19 @@ Which features and how many roles there are in the system are described in use-c
 
 ### 4.3. Content Management
 
-1. System should allow builders to create new communities with rules and specifications which are defined by builders. 
+1. System should allow builders to create new communities and post types which are placed in communities. 
 2. When Builders create new community, They should describe community name, description and semantic tag which is connected wikidata. 
 3. Communities should have primitive post type which is placed default in system. Primitive post type contains title, description and semantic tag.  
-4. Builders shall be able to add additional post types in specific community. They shall be able to add additional labels and describe their data types which can be audio, image, video, URI, text, geolocation, e-mail, date,  in new post type  as creating new post type 
-*  Name
-*  Description
-*  Tag (Semantic tag for connected wikidata) 
-*  Defining other community specific post types 
-2. Community specifications type should be image, audio, video, text, e-mail, tel, URI, date, location areas/labels and 
-3. Builders shall be able to add lots of specifications using these data types. 
-4. Every community should be consist a label which is tag of content and connected with wikidata and also description which describes what about community is. 
-5. Builders shall be able to edit existing communities and specifications on this communities.
-6. Users who have not builders role shall be able to post according to these specifications. 
-7. Users shall be able to like and comment other posts. 
-8. Builders shall be able to delete their own communities and normal user's posts. 
+4. Builders shall be able to add additional post types in specific community. Primitive post type labels which are name, description and semantic tag are placed in new post types as default. Builders shall be able to add additional labels and describe their data types which can be audio, image, video, URI, text, geolocation, e-mail, date as creating new post type. 
+5. Builders shall be able to set rules on labels as required or not required. Besides they shall be able to set some labels as number or combo list which is described content by builders. 
+6. System should validate e-mail, URI, geolocation when users fill these labels.
+7. Semantic tag label should be connected with wikidata. Builders or users shall be able to type freely this area and according to  results come from wikidata with categories. Builders and users shall be able to select  in list. 
+7. Builders shall be able to edit existing communities and post types on this communities.
+8. Users who have not builders role shall be able to post according to these specifications. 
+9. Users shall be able to like and comment post types on joining communities. 
+10. Builders shall be able to delete their own communities and user's posts or comments. 
 
-### 4.4. Share and Follow 
+### 4.4. Join Communities and Post
 
 1. Users shall be able to post in following communities according to community specifications.  
 3. Builders shall be able to delete posts which are shared in their community. 
