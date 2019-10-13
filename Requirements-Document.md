@@ -77,6 +77,6 @@ Which features and how many roles there are in the system are described in use-c
 
 ### Mockups
 
-### Homepage
+Homepage
 
 ![Homepage](https://user-images.githubusercontent.com/40141924/66716620-7a2d0380-edd8-11e9-90e2-fac23b5c8ba8.png)
