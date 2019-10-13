@@ -56,17 +56,18 @@ Which features and how many roles there are in the system are described in use-c
 
 ### 4.4. Join Communities and Post
 
-1. Users shall be able to post in following communities according to community specifications.  
+1. Users shall be able to search and join communities.
+2. Users shall be able to post in joining communities according to primitive post type or specified post types.  
 3. Builders shall be able to delete posts which are shared in their community. 
-4. When users want to add more specification to community, system shall provide builders to approve this request. If request is approved by one of the builders in that community, specification are added. 
+4. Users shall be able to comment below posts. 
 
 ### 4.5. Homepage 
 
 1. Homepage contains search area, communities menu and flow area which contains users shares and posts.
-2. Search area should be placed on above of the page with a search bar. 
-3. Users shall be able to search communities, posts, comments and users by keyword. 
-4. Communities menu should be placed on right side of the page. Top 5 related communities should be showed considering user activities and best matches according to following communities. 
-5. Flow area should consist of recent posts of following communities or top posts which are defined considering comment numbers and most views. 
+2. Search area should be placed on above the page with a search bar. 
+3. Users shall be able to search communities, post types, comments and users by keyword. 
+4. Communities menu should be placed on right side of the page. Top 5 related communities should be showed considering user activities and best matches according to joining communities. 
+5. Flow area should consist of recent posts of joining communities or top posts which are defined considering comment numbers and most views. 
 
 ### 4.6. User Dashboard 
 
