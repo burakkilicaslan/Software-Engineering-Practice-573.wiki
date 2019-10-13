@@ -43,8 +43,9 @@ Which features and how many roles there are in the system are described in use-c
 ### 4.3. Content Management
 
 1. System should allow builders to create new communities with rules and specifications which are defined by builders. 
-2. Every community should have "Name", "Description", "Semantic Tag" which is connected wiki data and primitive post type which consists of "Name", "Description" and "Semantic Tag". 
-3. Builders shall be able to add additional post types to primitive post type. 
+2. When Builders create new community, They should describe community name, description and semantic tag which is connected wikidata. 
+3. Communities should have primitive post type which is placed default in system. Primitive post type contains title, description and semantic tag.  
+4. Builders shall be able to add additional post types in specific community. They shall be able to add additional labels and describe their data types which can be audio, image, video, URI, text, geolocation, e-mail, date,  in new post type  as creating new post type 
 *  Name
 *  Description
 *  Tag (Semantic tag for connected wikidata) 
