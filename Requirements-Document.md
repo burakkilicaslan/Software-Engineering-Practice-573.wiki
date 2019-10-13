@@ -75,4 +75,8 @@ Which features and how many roles there are in the system are described in use-c
 3. Users shall be able to change their informations such as username, e-mail and passwords in User Profile page. Besides they shall be able to add personal informations such as university, hobbies, job etc.
 4. Users shall be able to view and edit own following communities, following users and posts.
 
+### Mockups
+
+### Homepage
+
 ![Homepage](https://user-images.githubusercontent.com/40141924/66716620-7a2d0380-edd8-11e9-90e2-fac23b5c8ba8.png)
