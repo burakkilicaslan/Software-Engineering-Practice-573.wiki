@@ -18,8 +18,8 @@ Which features and how many roles there are in the system are described in use-c
 | 1.1 | Builder/ Normal User | Register | Anybody shall be able to register website with validate e-mail and password. | 
 | 1.2 | Builder/ Normal User |Login | Users should login with their username and password. |
 | 1.3 | Builder |Content Management | Users who have builders role shall be able to create communities in order to share knowledges, hobbies, moments, to communicate with other users, to organize events etc..|
-| 1.4 | Builder/ Normal User/ Public | Homepage | Following communities, posts and users should be placed on homepage. For public users, top topic communities and posts should be placed.  |
-| 1.5 | Builder/ Normal User |Share and Follow| Users shall be able to share moments, hobbies etc. with posts in communities. Besides users shall be able to follow any communities without limited.|
+| 1.4 | Builder/ Normal User |Share and Follow| Users shall be able to share moments, hobbies etc. with posts in communities. Besides users shall be able to follow any communities without limited.|
+| 1.5 | Builder/ Normal User/ Public | Homepage | Following communities, posts and users should be placed on homepage. For public users, top topic communities and posts should be placed.  |
 | 1.6 | Builder/ Normal User |User Dashboard | Users shall be able to manage their informations, posts or activities in the system.|
 
 
@@ -43,6 +43,12 @@ Which features and how many roles there are in the system are described in use-c
 ### 4.3. Content Management
 
 1. System should allow builders to create new communities with rules and specifications which are defined by builders. 
+2. Every community should have "Name", "Description", "Semantic Tag" which is connected wiki data and primitive post type which consists of "Name", "Description" and "Semantic Tag". 
+3. Builders shall be able to add additional post types to primitive post type. 
+*  Name
+*  Description
+*  Tag (Semantic tag for connected wikidata) 
+*  Defining other community specific post types 
 2. Community specifications type should be image, audio, video, text, e-mail, tel, URI, date, location areas/labels and 
 3. Builders shall be able to add lots of specifications using these data types. 
 4. Every community should be consist a label which is tag of content and connected with wikidata and also description which describes what about community is. 
@@ -51,8 +57,13 @@ Which features and how many roles there are in the system are described in use-c
 7. Users shall be able to like and comment other posts. 
 8. Builders shall be able to delete their own communities and normal user's posts. 
 
+### 4.4. Share and Follow 
 
-### 4.4. Homepage 
+1. Users shall be able to post in following communities according to community specifications.  
+3. Builders shall be able to delete posts which are shared in their community. 
+4. When users want to add more specification to community, system shall provide builders to approve this request. If request is approved by one of the builders in that community, specification are added. 
+
+### 4.5. Homepage 
 
 1. Homepage contains search area, communities menu and flow area which contains users shares and posts.
 2. Search area should be placed on above of the page with a search bar. 
@@ -61,11 +72,7 @@ Which features and how many roles there are in the system are described in use-c
 5. Flow area should consist of recent posts of following communities or top posts which are defined considering comment numbers and most views. 
 
 
-### 4.5. Share and Follow 
 
-1. Users shall be able to post in following communities according to community specifications.  
-3. Builders shall be able to delete posts which are shared in their community. 
-4. When users want to add more specification to community, system shall provide builders to approve this request. If request is approved by one of the builders in that community, specification are added. 
 
 ### 4.6. User Dashboard 
 
