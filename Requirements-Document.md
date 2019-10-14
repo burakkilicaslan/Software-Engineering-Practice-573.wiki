@@ -45,7 +45,7 @@ Which features and how many roles there are in the system are described in use-c
 
 ![Login](https://user-images.githubusercontent.com/40141924/66716645-b82a2780-edd8-11e9-97c4-ad6863c7007c.png)
 
-### 4.3. Content Management
+### 4.2. Content Management
 
 1. System should allow builders to create new communities and post types which are placed in communities. 
 2. When Builders create new community, They should describe community name, description and semantic tag which is connected wikidata. 
@@ -67,7 +67,7 @@ Which features and how many roles there are in the system are described in use-c
 
 ![Create New Data Type](https://user-images.githubusercontent.com/40141924/66716662-f9bad280-edd8-11e9-9bd0-8522def97a8b.png)
 
-### 4.4. Join Communities and Post
+### 4.3. Join Communities and Post
 
 1. Users shall be able to search and join communities.
 2. Users shall be able to post in joining communities according to primitive post type or specified post types.  
@@ -78,7 +78,7 @@ Which features and how many roles there are in the system are described in use-c
 
 ![New Post](https://user-images.githubusercontent.com/40141924/66716670-12c38380-edd9-11e9-9865-07470dba8a3f.png)
 
-### 4.5. Homepage 
+### 4.4. Homepage 
 
 1. Homepage contains search area, communities menu and flow area which contains users shares and posts.
 2. Search area should be placed on above the page with a search bar. 
@@ -90,7 +90,7 @@ Which features and how many roles there are in the system are described in use-c
 
 ![Homepage](https://user-images.githubusercontent.com/40141924/66716620-7a2d0380-edd8-11e9-90e2-fac23b5c8ba8.png)
 
-### 4.6. User Dashboard 
+### 4.5. User Dashboard 
 
 1. User dashboard page should consist of four category. User Profile, Following Communities, Following Users, My Posts. 
 3. Users shall be able to change their informations such as username, e-mail and passwords in User Profile page. Besides they shall be able to add personal informations such as university, hobbies, job etc.
