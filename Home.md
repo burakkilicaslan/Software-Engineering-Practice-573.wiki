@@ -1,4 +1,5 @@
 Welcome to the Software-Development-Practice wiki!
+
 This is my first web-development project with django framework. Project documents is listed below.
 
 [1. About Wikidata](https://github.com/burakkilicaslan/Software-Development-Practice/wiki/About-WikiData)
