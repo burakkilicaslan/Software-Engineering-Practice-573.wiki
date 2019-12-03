@@ -24,22 +24,15 @@ Which features and how many roles there are in the system are described in use-c
 
 ## 4. Functional Requirements
 
-### 4.1. Register & Login
+### 4.1. Register&Login
 
-**4.1.1. Register**
-
-1. When anybody want to register system, he/she should enter name, surname, e-mail, username and password.
-2. System should check username whether another user has or not.
-3. After that, system should send an e-mail to user because of validation.
-4. User should open e-mail and validate account to complete registration successfully.
-
-**4.1.2. Login**
-
-1. Users should login with their username and password. 
-2. System should check typing username and password with database. 
-3. If result is okey, users are allowed to access system. If result is nok, error message is provided.
-4. In case of forgetting username or password, users shall be able to use "I don't remember my username or password" link and providing enter their e-mail address.
-5. System send an e-mail which contains their username and a link to reset their informations. By clicking this link, users shall be able to reset their password.
+4.1.1. When anybody want to register system, he/she shall enter name, surname, e-mail, username and password.
+4.1.2. System shall check username whether another user has or not.
+4.1.3. System shall validate that e-mail is  send an e-mail to user because of validation.
+4.1.4. Users shall be able to login with their username and password. 
+4.1.5. System shall check typing username and password with database. 
+4.1.6. If result is okey, users shall be allowed to access system. If result is nok, error message is provided.
+4.1.7. In case of forgetting username or password, users shall be able to reset their password. 
 
 **Login Page Mockup**
 
