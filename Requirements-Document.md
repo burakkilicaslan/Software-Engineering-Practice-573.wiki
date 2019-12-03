@@ -26,13 +26,13 @@ Which features and how many roles there are in the system are described in use-c
 
 ### 4.1. Register&Login
 
-4.1.1. When anybody want to register system, he/she shall enter name, surname, e-mail, username and password.
-4.1.2. System shall check username whether another user has or not.
-4.1.3. System shall validate that e-mail is  send an e-mail to user because of validation.
-4.1.4. Users shall be able to login with their username and password. 
-4.1.5. System shall check typing username and password with database. 
-4.1.6. If result is okey, users shall be allowed to access system. If result is nok, error message is provided.
-4.1.7. In case of forgetting username or password, users shall be able to reset their password. 
+* 4.1.1. When anybody want to register system, he/she shall enter name, surname, e-mail, username and password.
+* 4.1.2. System shall check username whether another user has or not.
+* 4.1.3. System shall validate that e-mail is  send an e-mail to user because of validation.
+* 4.1.4. Users shall be able to login with their username and password. 
+* 4.1.5. System shall check typing username and password with database. 
+* 4.1.6. If result is okey, users shall be allowed to access system. If result is nok, error message is provided.
+* 4.1.7. In case of forgetting username or password, users shall be able to reset their password. 
 
 **Login Page Mockup**
 
