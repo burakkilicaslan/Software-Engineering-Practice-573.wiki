@@ -40,17 +40,26 @@ Which features and how many roles there are in the system are described in use-c
 
 ### 4.2. Content Management
 
-1. System should allow builders to create new communities and post types which are placed in communities. 
-2. When Builders create new community, They should describe community name, description and semantic tag which is connected wikidata. 
-3. Communities should have primitive post type which is placed default in system. Primitive post type contains title, description and semantic tag.  
-4. Builders shall be able to add additional post types in specific community. Primitive post type labels which are name, description and semantic tag are placed in new post types as default. Builders shall be able to add additional labels and describe their data types which can be audio, image, video, URI, text, geolocation, e-mail, date as creating new post type. 
-5. Builders shall be able to set rules on labels as required or not required. Besides they shall be able to set some labels as number or combo list which is described content by builders. 
-6. System should validate e-mail, URI, geolocation when users fill these labels.
-7. Semantic tag label should be connected with wikidata. Builders or users shall be able to type freely this area and results come from wikidata with categories as list. They shall be able to select suitable tag in this list and rename it as they want. Selected and renamed tag should keep in database and recommendation should be according to these tags.
-8. Builders shall be able to edit existing communities and post types on this communities.
-9. Users who have not builders role shall be able to post according to these specifications. 
-10. Users shall be able to like and comment post types on joining communities. 
-11. Builders shall be able to delete their own communities and user's posts or comments. 
+4.2.1. All users shall be able to create new communities
+4.2.2. Users who create new community shall describe "community name", "community description" and "community semantic tag" which is retrieved from wikidata. 
+4.2.3. System shall create primitive post_types for every creating communities. 
+4.2.4. Primitive post_type shall contains "post_type title", "post_type description" and "post_type semantig tag".
+4.2.5. All users shall be able to join any community without any restriction. 
+4.2.6. All users shall be able to create new post type under joining community with primitive post_type. 
+4.2.7. All users shall be able to create new post types by adding additional custom labels to primitive post_types. 
+4.2.8. Additional custom labels data types shall be "text", "URL", "audio", "e-mail", "number", "date/time", "video", "geo-location" and "image".
+4.2.9. All users shall be able to define whether additional custom label is required or not. 
+4.2.10. All users shall be able to add post to any post_type under communities. 
+4.2.11. Communities shall 
+
+
+4.2.5. Builders shall be able to set rules on labels as required or not required. Besides they shall be able to set some labels as number or combo list which is described content by builders. 
+4.2.6. System should validate e-mail, URI, geolocation when users fill these labels.
+4.2.7. Semantic tag label should be connected with wikidata. Builders or users shall be able to type freely this area and results come from wikidata with categories as list. They shall be able to select suitable tag in this list and rename it as they want. Selected and renamed tag should keep in database and recommendation should be according to these tags.
+4.2.8. Builders shall be able to edit existing communities and post types on this communities.
+4.2.9. Users who have not builders role shall be able to post according to these specifications. 
+4.2.10. Users shall be able to like and comment post types on joining communities. 
+4.2.11. Builders shall be able to delete their own communities and user's posts or comments. 
 
 **Create New Community Mockup**
 
